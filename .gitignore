@@ -1,0 +1,47 @@
+# =============================================================================
+# Paths listed below stay on your machine (or CI artifacts). They are NOT
+# uploaded to GitHub when you push.
+#
+# This .gitignore file itself SHOULD be committed — that is normal and expected.
+# =============================================================================
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments (local only — never commit)
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Packaging outputs (local only — publish via Actions artifacts if needed)
+build/
+dist/
+*.spec
+*.egg-info/
+
+# Local packaged binaries
+*.exe
+*.msi
+*.dmg
+
+# Local draft for pasting into a GitHub Release description
+RELEASE_BODY.md
+
+# Local-only notes (never commit — private next-work scratchpad)
+LOCAL_NOTES.md
+
+# Secrets
+.env
+.env.*
